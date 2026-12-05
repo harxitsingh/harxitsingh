@@ -4,10 +4,6 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00C9FF&center=true&vCenter=true&width=650&height=45&lines=Building+full-stack+apps+with+MERN;Solving+DSA+in+Java%2C+one+problem+at+a+time;Exploring+Data+Analysis+and+AI;Open+to+internship+opportunities" alt="Typing SVG" />
-
-<br/>
-
 <a href="https://www.linkedin.com/in/harshitsingh-cse/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://leetcode.com/u/harshitsingh7/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 <a href="https://github.com/harxitsingh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -24,7 +20,6 @@
   <li>🎓 Final-year <b>B.Tech CSE</b> student at <b>Babu Banarasi Das University, Lucknow</b> (2023 – 2027)</li>
   <li>💻 Building full-stack web apps with the <b>MERN</b> stack</li>
   <li>🧩 Sharpening my <b>Data Structures &amp; Algorithms</b> in <b>Java</b></li>
-  <li>📊 Exploring <b>Data Analysis &amp; AI</b> through projects and hands-on training</li>
   <li>🏆 Winner of <b>Smart Designing with Generative AI</b> and runner-up at <b>AI Pixel Sprint</b></li>
   <li>🚀 Looking for <b>internship opportunities</b> where I can build, learn and contribute</li>
   <li>📫 Reach me on <a href="https://www.linkedin.com/in/harshitsingh-cse/">LinkedIn</a> or <a href="mailto:harxitsingh@gmail.com">email</a></li>
@@ -52,13 +47,10 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
-<p><b>Data &amp; Databases</b></p>
+<p><b>Databases</b></p>
 
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 
 <p><b>Tools</b></p>
 
@@ -122,8 +114,7 @@
 
 <div align="center">
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harxitsingh&theme=tokyonight" alt="GitHub stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harxitsingh&theme=tokyonight" alt="Top languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=harxitsingh&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF" alt="GitHub streak stats" />
 
 <br/><br/>
 
